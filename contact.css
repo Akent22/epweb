@@ -1,0 +1,68 @@
+:root {
+    --primary: #1a365d;
+    --secondary: #d69e2e;
+    --dark: #2d3748;
+    --light: #edf2f7;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body { background-color: var(--light); color: var(--dark); }
+
+.navbar {
+    background-color: var(--primary); padding: 1rem 2rem;
+    position: sticky; top: 0; z-index: 100;
+}
+
+.nav-container {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; justify-content: space-between; align-items: center;
+}
+
+.logo { color: var(--white); font-size: 1.5rem; font-weight: bold; text-decoration: none; }
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links a { color: var(--white); text-decoration: none; font-weight: 500; }
+.nav-links a:hover, .nav-links a.active { color: var(--secondary); }
+
+.page-header {
+    background: linear-gradient(rgba(26, 54, 93, 0.85), rgba(26, 54, 93, 0.95)), url('https://images.unsplash.com/photo-1455734729978-db1ae4f687fc?auto=format&fit=crop&q=80&w=1200') no-repeat center/cover;
+    color: var(--white); text-align: center; padding: 5rem 1rem;
+}
+
+.container { max-width: 700px; margin: 3rem auto; padding: 0 1rem; }
+
+.contact-box {
+    background: var(--white); padding: 2.5rem; border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.form-group { margin-bottom: 1.5rem; }
+label { display: block; margin-bottom: 0.5rem; font-weight: 500; }
+
+input, textarea {
+    width: 100%; padding: 0.75rem; border: 1px solid #cbd5e0;
+    border-radius: 4px; font-size: 1rem; outline: none; background: #f7fafc;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--primary); background: var(--white);
+    box-shadow: 0 0 0 3px rgba(26, 54, 93, 0.15);
+}
+
+.send-btn {
+    width: 100%; background: var(--primary); color: var(--white);
+    padding: 1rem; border: none; border-radius: 4px; font-size: 1.1rem;
+    font-weight: bold; cursor: pointer; transition: background 0.2s;
+}
+
+.send-btn:hover { background: #2a4365; }
+
+.alert { margin-top: 1.5rem; padding: 1rem; border-radius: 4px; text-align: center; font-weight: 500; }
+.alert.success { background: #c6f6d5; color: #22543d; border: 1px solid #9ae6b4; }
+.hidden { display: none; }
+
+footer { background: var(--primary); color: var(--white); text-align: center; padding: 2rem; margin-top: 5rem; }

@@ -1,0 +1,26 @@
+:root {
+    --primary: #1a365d; --secondary: #d69e2e; --dark: #2d3748; --light: #edf2f7; --white: #ffffff;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background: var(--light); color: var(--dark); }
+
+.navbar { background: var(--primary); padding: 1rem 2rem; position: sticky; top: 0; z-index: 100; }
+.nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; }
+.logo { color: var(--white); font-weight: bold; text-decoration: none; font-size: 1.5rem; }
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links a { color: var(--white); text-decoration: none; }
+.nav-links a.active { color: var(--secondary); }
+
+.page-header {
+    background: linear-gradient(rgba(26, 54, 93, 0.85), rgba(26, 54, 93, 0.95)), url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=1200') no-repeat center/cover;
+    color: var(--white); text-align: center; padding: 5rem 1rem;
+}
+.container { max-width: 1200px; margin: 3rem auto; padding: 0 1rem; }
+
+.groups-layout-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; }
+.fellowship-box { background: var(--white); padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 4px solid var(--primary); transition: transform 0.2s; }
+.fellowship-box:hover { transform: translateY(-4px); }
+.box-name { color: var(--primary); font-size: 1.35rem; margin-bottom: 0.3rem; }
+.box-timeline-stamp { display: inline-block; font-size: 0.8rem; background: #feebc8; color: #c05621; padding: 0.2rem 0.5rem; border-radius: 4px; font-weight: bold; margin-bottom: 1rem; }
+
+footer { background: var(--primary); color: var(--white); text-align: center; padding: 2rem; margin-top: 5rem; }

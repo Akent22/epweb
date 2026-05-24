@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Divine Victory</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Admin Console</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="groups.html">Groups</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="admin.html" class="active">Admin</a></li>
+                 <li><a href="Membershipform.html">Membership form</a></li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <main class="admin-container">
+        <h1>Congregational Database Admin Panel</h1>
+        <p class="subtitle">Manage member registrations and message submissions live from local cache storage records.</p>
+
+        <section class="admin-section">
+            <h2>Registered Church Members</h2>
+            <div class="table-responsive">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Full Name</th>
+                            <th>Phone Number</th>
+                            <th>Email Address</th>
+                            <th>Baptismal Status</th>
+                            <th>Confirmation Status</th>
+                            <th>Group/Auxiliary</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="membersTableBody">
+                        <!-- Loaded dynamically -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="admin-section">
+            <h2>Contact Messages & Prayer Requests</h2>
+            <div class="table-responsive">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Sender Name</th>
+                            <th>Email</th>
+                            <th>Message</th>
+                            <th>Date Sent</th>
+                        </tr>
+                    </thead>
+                    <tbody id="messagesTableBody">
+                        <!-- Loaded dynamically -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>

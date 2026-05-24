@@ -1,0 +1,36 @@
+:root {
+    --primary: #1a365d;
+    --danger: #e53e3e;
+    --dark: #2d3748;
+    --light: #edf2f7;
+    --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background: var(--light); color: var(--dark); padding-bottom: 4rem; }
+
+.navbar { background: #2d3748; padding: 1rem 2rem; }
+.nav-container { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; }
+.logo { color: var(--white); font-weight: bold; text-decoration: none; }
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links a { color: var(--white); text-decoration: none; }
+.nav-links a.active { color: #ecc94b; font-weight: bold; }
+
+.admin-container { max-width: 1400px; margin: 2rem auto; padding: 0 1rem; }
+h1 { color: var(--primary); margin-bottom: 0.5rem; }
+.subtitle { color: #718096; margin-bottom: 3rem; }
+
+.admin-section { background: var(--white); padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); margin-bottom: 3rem; }
+.admin-section h2 { margin-bottom: 1.5rem; color: var(--primary); border-bottom: 2px solid var(--light); padding-bottom: 0.5rem; }
+
+.table-responsive { width: 100%; overflow-x: auto; }
+.data-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem; }
+.data-table th, .data-table td { padding: 1rem; border-bottom: 1px solid #e2e8f0; }
+.data-table th { background: #f7fafc; color: var(--primary); font-weight: 600; }
+
+.delete-btn {
+    background: var(--danger); color: var(--white); border: none;
+    padding: 0.4rem 0.8rem; border-radius: 4px; cursor: pointer; font-weight: 500;
+}
+.delete-btn:hover { background: #c53030; }
+.empty-row { text-align: center; color: #a0aec0; padding: 2rem !important; }

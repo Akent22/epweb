@@ -1,0 +1,32 @@
+:root {
+    --primary: #1a365d; --secondary: #d69e2e; --dark: #2d3748; --light: #edf2f7; --white: #ffffff;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background: var(--light); color: var(--dark); }
+
+/* Navigation styling alignment links inherited */
+.navbar { background: var(--primary); padding: 1rem 2rem; position: sticky; top: 0; z-index: 100; }
+.nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; }
+.logo { color: var(--white); font-weight: bold; text-decoration: none; font-size: 1.5rem; }
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links a { color: var(--white); text-decoration: none; }
+.nav-links a.active { color: var(--secondary); }
+
+.page-header {
+    background: linear-gradient(rgba(26, 54, 93, 0.85), rgba(26, 54, 93, 0.95)), url('https://images.unsplash.com/photo-1438032005730-c779502df39b?auto=format&fit=crop&q=80&w=1200') no-repeat center/cover;
+    color: var(--white); text-align: center; padding: 5rem 1rem;
+}
+.container { max-width: 1100px; margin: 3rem auto; padding: 0 1rem; }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 4rem; }
+.about-card { background: var(--white); padding: 2.5rem; border-radius: 8px; border-top: 4px solid var(--secondary); box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+.about-card h2 { color: var(--primary); margin-bottom: 1rem; }
+
+/* Timeline UI block elements */
+.timeline-container { background: var(--white); padding: 3rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+.timeline-container h2 { text-align: center; color: var(--primary); margin-bottom: 2rem; }
+.milestone-node { border-left: 3px solid var(--secondary); padding-left: 1.5rem; margin-bottom: 1.5rem; position: relative; }
+.node-year { font-weight: bold; color: var(--secondary); font-size: 1.2rem; }
+.node-title { font-weight: 600; color: var(--primary); margin: 0.2rem 0; }
+
+footer { background: var(--primary); color: var(--white); text-align: center; padding: 2rem; margin-top: 5rem; }
+@media(max-width: 768px) { .about-grid { grid-template-columns: 1fr; } }

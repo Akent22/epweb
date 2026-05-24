@@ -1,0 +1,101 @@
+:root {
+    --primary-color: #1a365d;
+    --secondary-color: #d69e2e;
+    --text-dark: #2d3748;
+    --text-light: #f7fafc;
+    --bg-light: #edf2f7;
+    --white: #ffffff;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* Master Shared Navbar Settings */
+.navbar {
+    background-color: var(--primary-color);
+    padding: 1rem 2rem;
+    position: sticky; top: 0; z-index: 100;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; justify-content: space-between; align-items: center;
+}
+
+.logo {
+    color: var(--white); font-size: 1.5rem; font-weight: bold; text-decoration: none;
+}
+
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links a {
+    color: var(--white); text-decoration: none; font-weight: 500; transition: var(--transition);
+}
+
+.nav-links a:hover, .nav-links a.active { color: var(--secondary-color); }
+
+/* Showcase Home Hero Layout */
+.hero {
+    background: linear-gradient(rgba(26, 54, 93, 0.8), rgba(26, 54, 93, 0.9)), 
+                url('https://images.unsplash.com/photo-1438032005730-c779502df39b?auto=format&fit=crop&q=80&w=1400') no-repeat center center/cover;
+    color: var(--white); padding: 8rem 2rem; text-align: center;
+}
+
+.hero-content { max-width: 800px; margin: 0 auto; }
+.hero-tagline {
+    color: var(--secondary-color); font-weight: bold; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem;
+}
+
+.hero h1 { font-size: 3rem; margin: 1rem 0; font-weight: 800; }
+.hero p { font-size: 1.2rem; margin-bottom: 2.5rem; color: #e2e8f0; }
+.hero-buttons { display: flex; justify-content: center; gap: 1rem; }
+
+.btn { padding: 0.8rem 2rem; border-radius: 4px; text-decoration: none; font-weight: bold; transition: var(--transition); }
+.primary-btn { background-color: var(--secondary-color); color: var(--primary-color); }
+.primary-btn:hover { background-color: #b7791f; color: var(--white); }
+.secondary-btn { border: 2px solid var(--white); color: var(--white); }
+.secondary-btn:hover { background-color: var(--white); color: var(--primary-color); }
+
+/* Home Notice Strip layout element */
+.notice-bar {
+    background-color: #feebc8; border-bottom: 2px solid var(--secondary-color); color: #c05621; padding: 0.75rem 2rem; text-align: center; font-size: 0.95rem;
+}
+
+.home-container { max-width: 1200px; margin: 4rem auto; padding: 0 1.5rem; }
+.section-title { text-align: center; color: var(--primary-color); font-size: 2rem; margin-bottom: 3rem; }
+
+/* Grid Structures */
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+.service-card { background-color: var(--white); padding: 2.5rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); transition: transform 0.2s; }
+.service-card:hover { transform: translateY(-5px); }
+.service-card.highlight { border: 2px solid var(--secondary-color); }
+.service-card h3 { color: var(--primary-color); margin-bottom: 0.5rem; }
+.service-time { display: inline-block; color: var(--secondary-color); font-weight: bold; margin-bottom: 1rem; }
+
+.section-divider { border: 0; height: 1px; background: #e2e8f0; margin: 5rem 0; }
+.shortcuts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.shortcut-box { background-color: var(--white); padding: 2.5rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); border-top: 4px solid var(--primary-color); }
+.shortcut-box h4 { font-size: 1.3rem; color: var(--primary-color); margin-bottom: 0.75rem; }
+.shortcut-box p { color: #4a5568; margin-bottom: 1.5rem; }
+.box-link { color: var(--secondary-color); text-decoration: none; font-weight: bold; }
+.box-link:hover { text-decoration: underline; }
+
+footer { background-color: var(--primary-color); color: var(--white); text-align: center; padding: 2.5rem; margin-top: 6rem; }
+.social-link a{
+    margin:-right: 15px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.2rem; }
+    .hero-buttons { flex-direction: column; gap: 0.75rem; }
+    .shortcuts-grid { grid-template-columns: 1fr; }
+}

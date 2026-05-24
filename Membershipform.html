@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registry Census - Divine Victory</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Divine Victory</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="groups.html">Groups</a></li>
+                <li><a href="contact.html" class="active">Member Registry</a></li>
+                <li><a href="admin.html">Admin Panel</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Electronic Membership & Census Forms</h1>
+        <p>Ensure your operational metadata details are properly stored in the central index matrix.</p>
+    </header>
+
+    <main class="container">
+        <div class="ui-form-card">
+            <h2>Congregational Census Questionnaire</h2>
+            <p class="form-helper">Fill out each block accurately. Data will be instantly cataloged and retrievable on the admin panel dashboard.</p>
+            
+            <form id="censusFormElement">
+                <!-- Section Block A -->
+                <fieldset class="form-block">
+                    <legend>A. Primary Demographic Information</legend>
+                    <div class="field-item">
+                        <label for="inputName">Full Name *</label>
+                        <input type="text" id="inputName" required placeholder="Jane Doe">
+                    </div>
+                    <div class="field-split-row">
+                        <div class="field-item">
+                            <label for="inputPhone">Phone Number *</label>
+                            <input type="tel" id="inputPhone" required placeholder="024 000 0000">
+                        </div>
+                        <div class="field-item">
+                            <label for="inputEmail">Email Address</label>
+                            <input type="email" id="inputEmail" placeholder="jane@domain.com">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- Section Block B -->
+                <fieldset class="form-block">
+                    <legend>B. Ecclesiastical / Group Profiling</legend>
+                    <div class="field-split-row">
+                        <div class="field-item">
+                            <label for="selectBaptism">Baptismal Status *</label>
+                            <select id="selectBaptism" required>
+                                <option value="">-- Click Options --</option>
+                                <option value="Baptized">Baptized</option>
+                                <option value="Not Baptized">Not Baptized</option>
+                            </select>
+                        </div>
+                        <div class="field-item">
+                            <label for="selectConfirmation">Confirmation Status *</label>
+                            <select id="selectConfirmation" required>
+                                <option value="">-- Click Options --</option>
+                                <option value="Confirmed">Confirmed</option>
+                                <option value="Not Confirmed">Not Confirmed</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="field-item" style="margin-top: 1rem;">
+                        <label for="selectGroup">Assigned Auxillary Fellowship</label>
+                        <select id="selectGroup">
+                            <option value="None / General Congregation">None / General Congregation</option>
+                            <option value="Men's Fellowship">Men's Fellowship</option>
+                            <option value="Women's Fellowship">Women's Fellowship</option>
+                            <option value="Youth Assembly (YPG)">Youth Assembly (YPG)</option>
+                            <option value="The Sanctuary Choir">The Sanctuary Choir</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="execute-submit-btn">Commit Registration To Database</button>
+            </form>
+
+            <div id="uiNotificationAlert" class="notification-box state-hidden"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Evangelical Presbyterian Church, Divine Victory Congregation. All Rights Reserved.</p>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>
+</html>
